@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cyber Smart - Cyber Threats</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <a class="brand" href="index.html">🛡️ Cyber Smart</a>
+    <button class="menu-button" id="menuButton">Menu</button>
+    <nav id="mainNav" aria-label="Main navigation">
+      <a href="index.html">Home</a><a href="threats.html">Cyber Threats</a>
+      <a href="browsing.html">Safe Browsing</a><a href="passwords.html">Password Safety</a>
+      <a href="quiz.html">Awareness Quiz</a>
+    </nav>
+  </header>
+  <main>
+    <section>
+      <h1>Common cyber threats</h1>
+      <p>Search this list to learn about common online risks.</p>
+      <label for="threatSearch">Search threats</label>
+      <input class="text-input" id="threatSearch" type="search" placeholder="Type a threat name">
+      <table id="threatTable">
+        <caption>Examples of cyber threats</caption>
+        <tr><th>Threat</th><th>What it means</th><th>Warning sign</th></tr>
+        <tr><td>Phishing</td><td>A fake message tries to get private information.</td><td>Urgent language or a strange link</td></tr>
+        <tr><td>Malware</td><td>Harmful software that can affect a device.</td><td>Unexpected downloads or pop-ups</td></tr>
+        <tr><td>Password attack</td><td>Someone tries to steal or guess a password.</td><td>A sign-in alert you do not recognize</td></tr>
+        <tr><td>Identity scam</td><td>A scammer pretends to be someone you trust.</td><td>Requests for money or private details</td></tr>
+      </table>
+      <p id="searchMessage">Showing all threats.</p>
+      <p class="note"><strong>Stay safe:</strong> Do not click suspicious links. Check with someone you trust.</p>
+    </section>
+  </main>
+  <footer><p>Cyber Smart - A beginner awareness project</p></footer>
+</body>
+</html>

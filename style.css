@@ -1,0 +1,64 @@
+/* Simple styles shared by all pages */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  color: #24333e;
+  background: #f8f8f3;
+}
+
+header, main, footer {
+  padding: 16px;
+}
+
+header, footer {
+  background: white;
+  border-bottom: 1px solid #ddd;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.brand { font-size: 20px; font-weight: bold; text-decoration: none; }
+nav { display: flex; flex-wrap: wrap; gap: 12px; }
+nav a, a { color: #315b7d; }
+nav a { text-decoration: none; }
+nav a:hover { text-decoration: underline; }
+.menu-button { display: none; }
+main { max-width: 1000px; margin: auto; }
+.hero, .cards, .split { display: flex; gap: 24px; align-items: center; }
+.hero { justify-content: space-between; padding: 48px 0; }
+.hero > div { max-width: 520px; }
+.hero-image { width: 38%; max-width: 360px; }
+h1 { font-size: 42px; line-height: 1.1; }
+h2 { margin-top: 28px; }
+.eyebrow { color: #315b7d; font-weight: bold; text-transform: uppercase; }
+.button { display: inline-block; padding: 10px 16px; color: white; background: #315b7d; border: 0; border-radius: 5px; text-decoration: none; cursor: pointer; }
+.card, .tracker, fieldset, .note { background: white; padding: 18px; border: 1px solid #ddd; border-radius: 8px; }
+.card { flex: 1; }
+.quote-box { padding: 24px; margin: 24px 0; text-align: center; background: #f7eadc; border-radius: 8px; }
+.tracker { max-width: 700px; }
+.habit-list { padding: 0; list-style: none; }
+.habit-list li { padding: 8px 0; }
+.progress-track { height: 12px; background: #e8f1f7; }
+.progress-track div { height: 12px; background: #315b7d; }
+.text-input { width: 100%; padding: 10px; margin: 6px 0 12px; border: 1px solid #aaa; box-sizing: border-box; }
+table { width: 100%; border-collapse: collapse; background: white; }
+th, td { padding: 10px; border: 1px solid #ccc; text-align: left; }
+th { background: #e8f1f7; }
+fieldset { margin: 16px 0; }
+.answer { display: block; margin: 8px 0; }
+.password-row { display: flex; gap: 8px; }
+footer { margin-top: 30px; text-align: center; }
+
+@media (max-width: 700px) {
+  .menu-button { display: block; }
+  nav { display: none; width: 100%; flex-direction: column; }
+  nav.open { display: flex; }
+  .hero, .cards, .split { flex-direction: column; align-items: flex-start; }
+  .hero-image { width: 80%; align-self: center; }
+}

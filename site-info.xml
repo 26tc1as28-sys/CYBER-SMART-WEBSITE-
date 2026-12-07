@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cyberSmartSite>
+  <siteName>Cyber Smart</siteName>
+  <topic>Cyber security awareness</topic>
+  <pages>
+    <page id="home" file="index.html"><title>Home</title><linksTo>threats browsing passwords quiz</linksTo></page>
+    <page id="threats" file="threats.html"><title>Cyber Threats</title><linksTo>browsing passwords quiz</linksTo><threat>Phishing</threat><threat>Malware</threat></page>
+    <page id="browsing" file="browsing.html"><title>Safe Browsing</title><linksTo>threats passwords quiz</linksTo><practice>Check links</practice><practice>Protect personal details</practice></page>
+    <page id="passwords" file="passwords.html"><title>Password Safety</title><linksTo>threats browsing quiz</linksTo><practice>Use unique passwords</practice><practice>Turn on two-step verification</practice></page>
+    <page id="quiz" file="quiz.html"><title>Awareness Quiz</title><linksTo>threats browsing passwords</linksTo><questionCount>3</questionCount></page>
+  </pages>
+</cyberSmartSite>

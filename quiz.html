@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cyber Smart - Awareness Quiz</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <a class="brand" href="index.html">🛡️ Cyber Smart</a>
+    <button class="menu-button" id="menuButton">Menu</button>
+    <nav id="mainNav" aria-label="Main navigation">
+      <a href="index.html">Home</a><a href="threats.html">Cyber Threats</a>
+      <a href="browsing.html">Safe Browsing</a><a href="passwords.html">Password Safety</a>
+      <a href="quiz.html">Awareness Quiz</a>
+    </nav>
+  </header>
+  <main>
+    <section>
+      <h1>Cyber awareness quiz</h1>
+      <p>Choose one answer for each question and check your score.</p>
+      <form id="quizForm">
+        <fieldset>
+          <legend>1. A strange email asks you to sign in with its link. What should you do?</legend>
+          <label class="answer"><input type="radio" name="q1" value="a" required> Click it quickly</label>
+          <label class="answer"><input type="radio" name="q1" value="b"> Check the sender and visit the real website</label>
+        </fieldset>
+        <fieldset>
+          <legend>2. Which password is safer?</legend>
+          <label class="answer"><input type="radio" name="q2" value="a" required> The same one for every account</label>
+          <label class="answer"><input type="radio" name="q2" value="b"> A different, long password for each account</label>
+        </fieldset>
+        <fieldset>
+          <legend>3. What should you do with an unexpected attachment?</legend>
+          <label class="answer"><input type="radio" name="q3" value="a" required> Check with the sender before opening it</label>
+          <label class="answer"><input type="radio" name="q3" value="b"> Open it right away</label>
+        </fieldset>
+        <button class="button" type="submit">Check answers</button>
+        <button class="button" type="reset">Try again</button>
+      </form>
+      <p id="quizResult" aria-live="polite"></p>
+    </section>
+  </main>
+  <footer><p>Cyber Smart - A beginner awareness project</p></footer>
+</body>
+</html>

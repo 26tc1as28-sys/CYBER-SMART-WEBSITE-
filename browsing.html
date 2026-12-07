@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cyber Smart - Safe Browsing</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <a class="brand" href="index.html">🛡️ Cyber Smart</a>
+    <button class="menu-button" id="menuButton">Menu</button>
+    <nav id="mainNav" aria-label="Main navigation">
+      <a href="index.html">Home</a><a href="threats.html">Cyber Threats</a>
+      <a href="browsing.html">Safe Browsing</a><a href="passwords.html">Password Safety</a>
+      <a href="quiz.html">Awareness Quiz</a>
+    </nav>
+  </header>
+  <main>
+    <section>
+      <h1>Safe browsing</h1>
+      <p>Check each habit you already follow when you are online.</p>
+      <div class="tracker">
+        <h2>My safety checklist</h2>
+        <ul class="habit-list">
+          <li><label><input type="checkbox" class="habit-check"> Check links before opening them</label></li>
+          <li><label><input type="checkbox" class="habit-check"> Keep personal details private</label></li>
+          <li><label><input type="checkbox" class="habit-check"> Install updates from trusted sources</label></li>
+          <li><label><input type="checkbox" class="habit-check"> Verify a sender before replying</label></li>
+        </ul>
+        <p id="progressText">0 of 4 habits checked</p>
+        <div class="progress-track"><div id="progressBar"></div></div>
+        <button class="button" id="resetHabits">Clear checks</button>
+      </div>
+      <h2>Before you click</h2>
+      <ol><li>Look at the web address.</li><li>Be careful with unknown attachments.</li><li>Ask for help if a message feels wrong.</li></ol>
+    </section>
+  </main>
+  <footer><p>Cyber Smart - A beginner awareness project</p></footer>
+</body>
+</html>
